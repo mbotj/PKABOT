@@ -1,8 +1,10 @@
-# 牌咖 PKA · Telegram Mini Games
+# 牌咖 PKABOT · Telegram 棋牌小游戏 | PKA Mini Games
 
 **[打开牌咖 · Play on Telegram](https://t.me/PKABOT)**　｜　[中文官网](https://pkabot.win/?utm_source=github&utm_medium=referral&utm_campaign=readme)　｜　[English](https://pkabot.win/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=readme)
 
 想约朋友打牌，不用让每个人再装一个游戏。打开 Telegram 里的 **@PKABOT**，就能在手机或电脑上玩上百款棋牌、桌游和休闲游戏。
+
+**Free private rooms in Telegram.** Play Mahjong, Dou Dizhu, Chinese chess or party games with friends on mobile and desktop. [Browse the games in English](https://pkabot.win/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=games#games).
 
 ## 今晚有几个人？
 
@@ -18,7 +20,7 @@
 
 1. 在 [@PKABOT](https://t.me/PKABOT) 打开游戏大厅，选择支持好友房的多人玩法。
 2. 创建好友房，把邀请链接发到群里。
-3. 朋友点击链接入桌，人齐后开局。也可以在大厅选择「加入好友房」，输入房间号。
+3. 朋友点击链接入桌，人齐后开局。也可以在大厅选择「加入好友房」，输入六位房间号。
 
 好友房和单人游戏免费。真人匹配和人机对战会使用牌币，开始前请确认场次说明。
 
@@ -30,7 +32,11 @@
 
 PKA is a Telegram Mini App with 100+ games for mobile and desktop. Play Chinese chess (Xiangqi), Go, Gomoku, Dou Dizhu, Mahjong and drawing games with friends. Try Sudoku, Minesweeper or Spider Solitaire on your own.
 
-[Open the bot](https://t.me/PKABOT), choose a multiplayer game, create a free private room and share its link in your group chat. Friends can join from the link or enter the room number. Private rooms and solo games are free. Matchmaking and bot matches use PKA Coins.
+[Open the bot](https://t.me/PKABOT), choose a multiplayer game, create a free private room and share its link in your group chat. Friends can join from the link or enter the six-digit room code. Private rooms and solo games are free. Matchmaking and bot matches use PKA Coins.
+
+### New player rewards
+
+First registration earns **100 PKA Coins**. Sign up through a friend’s invitation for **50 coins each** and check in seven days in a row for another **716 coins**. A new player who completes all three earns **866 coins** in total.
 
 ## 帮助与客服 · Support
 
@@ -41,7 +47,7 @@ PKA is a Telegram Mini App with 100+ games for mobile and desktop. Play Chinese 
 
 ## 官网语言 · Languages
 
-[简体中文](https://pkabot.win/) · [English](https://pkabot.win/?lang=en) · [繁體中文](https://pkabot.win/?lang=zh-Hant) · [Русский](https://pkabot.win/?lang=ru) · [Tiếng Việt](https://pkabot.win/?lang=vi) · [ไทย](https://pkabot.win/?lang=th) · [Bahasa Indonesia](https://pkabot.win/?lang=id) · [日本語](https://pkabot.win/?lang=ja) · [한국어](https://pkabot.win/?lang=ko) · [Español](https://pkabot.win/?lang=es) · [Português](https://pkabot.win/?lang=pt) · [العربية](https://pkabot.win/?lang=ar)
+[简体中文](https://pkabot.win/?utm_source=github&utm_medium=referral&utm_campaign=languages) · [English](https://pkabot.win/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=languages) · [繁體中文](https://pkabot.win/?lang=zh-Hant&utm_source=github&utm_medium=referral&utm_campaign=languages) · [Русский](https://pkabot.win/?lang=ru&utm_source=github&utm_medium=referral&utm_campaign=languages) · [Tiếng Việt](https://pkabot.win/?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=languages) · [ไทย](https://pkabot.win/?lang=th&utm_source=github&utm_medium=referral&utm_campaign=languages) · [Bahasa Indonesia](https://pkabot.win/?lang=id&utm_source=github&utm_medium=referral&utm_campaign=languages) · [日本語](https://pkabot.win/?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=languages) · [한국어](https://pkabot.win/?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=languages) · [Español](https://pkabot.win/?lang=es&utm_source=github&utm_medium=referral&utm_campaign=languages) · [Português](https://pkabot.win/?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=languages) · [العربية](https://pkabot.win/?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=languages)
 
 仅供娱乐，严禁赌博及线下交易。牌币不可提现、转赠或兑换资产。
 
