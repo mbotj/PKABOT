@@ -22,7 +22,9 @@
 2. 创建好友房，把邀请链接发到群里。
 3. 朋友点击链接入桌，人齐后开局。也可以在大厅选择「加入好友房」，输入六位房间号。
 
-好友房和单人游戏免费。真人匹配和人机对战会使用牌币，开始前请确认场次说明。
+好友房免费。单人、残局、人机和匹配模式按档位使用牌币，会员同样适用。开局前请确认场次说明。
+
+[朋友点了邀请却没进同一桌？核对链接、房号和游戏模式](https://yimadui.com/guide/pkabot-friend-room?utm_source=github&utm_medium=referral&utm_campaign=pkabot_readme)
 
 ### 新人福利
 
@@ -32,7 +34,7 @@
 
 PKA is a Telegram Mini App with 100+ games for mobile and desktop. Play Chinese chess (Xiangqi), Go, Gomoku, Dou Dizhu, Mahjong and drawing games with friends. Try Sudoku, Minesweeper or Spider Solitaire on your own.
 
-[Open the bot](https://t.me/PKABOT), choose a multiplayer game, create a free private room and share its link in your group chat. Friends can join from the link or enter the six-digit room code. Private rooms and solo games are free. Matchmaking and bot matches use PKA Coins.
+[Open the bot](https://t.me/PKABOT), choose a multiplayer game, create a free private room and share its link in your group chat. Friends can join from the link or enter the six-digit room code. Private rooms are free. Solo games, puzzles, bot matches and matchmaking use PKA Coins at the selected rate, including for members.
 
 ### New player rewards
 
