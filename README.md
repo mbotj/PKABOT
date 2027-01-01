@@ -6,6 +6,8 @@
 
 **Free private rooms in Telegram.** Play Mahjong, Dou Dizhu, Chinese chess or party games with friends on mobile and desktop. [Browse the games in English](https://pkabot.win/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=games#games).
 
+[创建房间和邀请好友](flowkit/guides.md)
+
 ## 今晚有几个人？
 
 | 人数 | 可以试试 |
@@ -54,6 +56,3 @@ First registration earns **100 PKA Coins**. Sign up through a friend’s invitat
 仅供娱乐，严禁赌博及线下交易。牌币不可提现、转赠或兑换资产。
 
 For entertainment only. No gambling or offline trading. Coins cannot be cashed out, transferred or redeemed for assets.
-
-
-[星轨精选 · 使用指南](flowkit/guides.md)
